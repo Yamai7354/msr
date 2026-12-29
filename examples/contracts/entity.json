@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "entity_id": "ent.actor.a",
+  "world_id": "world.agent-test",
+  "branch_id": "branch.main",
+  "kind": "instance",
+  "type_id": "type.actor",
+  "type_schema_version": "1.0.0",
+  "components": [
+    {
+      "schema_id": "comp.location",
+      "schema_version": "1.0.0",
+      "values": {
+        "place_id": "place.depot"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "containment": {
+    "world_id": "world.agent-test",
+    "local_id": "place.depot",
+    "pointer": "/components/0/values/place_id"
+  },
+  "ownership": null,
+  "template": null,
+  "creation_event_id": "evt.bootstrap.1",
+  "provenance": {
+    "author_id": "author.host",
+    "source": "msr.example",
+    "recorded_at_logical": 0
+  },
+  "quantities": [
+    {
+      "amount": 1,
+      "unit": "unit.claim"
+    }
+  ]
+}

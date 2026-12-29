@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "key": "genre.world",
+  "status": "explicit",
+  "kind": "genre",
+  "value": "fantasy",
+  "origin": "author.host",
+  "confidence": 40,
+  "edited_revision": 1
+}

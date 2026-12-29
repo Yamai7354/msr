@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "event_id": "evt.bootstrap.1",
+  "causal_parents": [],
+  "world_id": "world.agent-test",
+  "branch_id": "branch.main",
+  "committed_revision": 0,
+  "happened_at": 0,
+  "due_at": null,
+  "kind": "world.bootstrap",
+  "affected_entities": ["ent.actor.a"],
+  "effects": [
+    {
+      "effect_type": "entity.create",
+      "target_id": "ent.actor.a",
+      "values": {
+        "lifecycle": "active"
+      }
+    }
+  ],
+  "visibility": "scoped",
+  "law_id": "law.resource.nonnegative",
+  "law_version": "1.0.0",
+  "audit_wall_clock": null
+}

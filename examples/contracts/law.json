@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "law_id": "law.resource.nonnegative",
+  "version": "1.0.0",
+  "kind": "physical_prohibition",
+  "scope_kind": "world",
+  "scope_id": null,
+  "selector_kind": "action",
+  "selector_id": "resource.transfer",
+  "predicates": {
+    "min_amount": 0
+  },
+  "parameters": {
+    "unit": "unit.item"
+  },
+  "dependencies": [],
+  "exclusions": [],
+  "permitted_effects": ["prohibit"],
+  "permitted_overrides": [],
+  "handler_id": "handler.resource.transfer",
+  "handler_version": "1.0.0",
+  "source": "msr.example"
+}

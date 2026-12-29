@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0.0",
+  "environment_id": "world.agent-test",
+  "seed": 101,
+  "logical_time_unit": "tick",
+  "logical_quantum": 1,
+  "real_time_rate": {
+    "numerator": 1,
+    "denominator": 1
+  },
+  "selected_packs": [
+    {
+      "pack_id": "pack.resource",
+      "version": "1.0.0"
+    }
+  ],
+  "capabilities": [
+    {
+      "capability_id": "resource.transfer",
+      "status": "enabled",
+      "condition": null
+    }
+  ],
+  "laws": [
+    {
+      "schema_version": "1.0.0",
+      "law_id": "law.resource.nonnegative",
+      "version": "1.0.0",
+      "kind": "physical_prohibition",
+      "scope_kind": "world",
+      "scope_id": null,
+      "selector_kind": "action",
+      "selector_id": "resource.transfer",
+      "predicates": {
+        "min_amount": 0
+      },
+      "parameters": {
+        "unit": "unit.item"
+      },
+      "dependencies": [],
+      "exclusions": [],
+      "permitted_effects": ["prohibit"],
+      "permitted_overrides": [],
+      "handler_id": "handler.resource.transfer",
+      "handler_version": "1.0.0",
+      "source": "msr.example"
+    }
+  ],
+  "entity_schemas": [
+    {
+      "type_id": "type.actor",
+      "schema_version": "1.0.0",
+      "component_ids": ["comp.location"]
+    },
+    {
+      "type_id": "type.place",
+      "schema_version": "1.0.0",
+      "component_ids": []
+    }
+  ],
+  "initial_entities": [
+    {
+      "schema_version": "1.0.0",
+      "entity_id": "place.depot",
+      "world_id": "world.agent-test",
+      "branch_id": "branch.main",
+      "kind": "instance",
+      "type_id": "type.place",
+      "type_schema_version": "1.0.0",
+      "components": [],
+      "lifecycle": "active",
+      "containment": null,
+      "ownership": null,
+      "template": null,
+      "creation_event_id": "evt.bootstrap.1",
+      "provenance": {
+        "author_id": "author.host",
+        "source": "msr.example",
+        "recorded_at_logical": 0
+      },
+      "quantities": []
+    },
+    {
+      "schema_version": "1.0.0",
+      "entity_id": "ent.actor.a",
+      "world_id": "world.agent-test",
+      "branch_id": "branch.main",
+      "kind": "instance",
+      "type_id": "type.actor",
+      "type_schema_version": "1.0.0",
+      "components": [
+        {
+          "schema_id": "comp.location",
+          "schema_version": "1.0.0",
+          "values": {
+            "place_id": "place.depot"
+          }
+        }
+      ],
+      "lifecycle": "active",
+      "containment": {
+        "world_id": "world.agent-test",
+        "local_id": "place.depot",
+        "pointer": "/components/0/values/place_id"
+      },
+      "ownership": null,
+      "template": null,
+      "creation_event_id": "evt.bootstrap.1",
+      "provenance": {
+        "author_id": "author.host",
+        "source": "msr.example",
+        "recorded_at_logical": 0
+      },
+      "quantities": [
+        {
+          "amount": 1,
+          "unit": "unit.claim"
+        }
+      ]
+    }
+  ],
+  "initial_resources": [
+    {
+      "resource_id": "res.token",
+      "owner": {
+        "world_id": "world.agent-test",
+        "local_id": "place.depot",
+        "pointer": null
+      },
+      "quantity": {
+        "amount": 1,
+        "unit": "unit.item"
+      }
+    }
+  ],
+  "initial_relations": [],
+  "provenance": {
+    "author_id": "author.host",
+    "source": "msr.example",
+    "recorded_at_logical": 0
+  },
+  "visibility": {
+    "default": "scoped",
+    "hidden_fields": ["/laws/0/predicates/min_amount"]
+  },
+  "content_templates": [],
+  "unresolved_required": []
+}

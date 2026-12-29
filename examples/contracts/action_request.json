@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "request_id": "req.claim.1",
+  "world_id": "world.agent-test",
+  "branch_id": "branch.main",
+  "expected_revision": 0,
+  "constitution_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "actor_id": "ent.actor.a",
+  "target_ids": ["res.token"],
+  "action_type": "resource.transfer",
+  "params": {
+    "amount": 1,
+    "unit": "unit.item"
+  },
+  "intent": "claim the remaining token",
+  "causal_refs": []
+}

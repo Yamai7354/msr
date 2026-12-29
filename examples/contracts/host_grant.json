@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "principal_id": "host.local",
+  "world_id": "world.agent-test",
+  "branch_id": "branch.main",
+  "role": "actor",
+  "bound_actor_id": "ent.actor.a",
+  "action_scope": ["resource.transfer"],
+  "target_scope": ["res.token"]
+}

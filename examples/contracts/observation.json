@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "observer_id": "ent.actor.a",
+  "event_id": "evt.bootstrap.1",
+  "world_id": "world.agent-test",
+  "branch_id": "branch.main",
+  "happened_at": 0,
+  "observed_at": 0,
+  "evidence": {
+    "kind": "world.bootstrap"
+  },
+  "redacted_fields": ["/effects/0/values/lifecycle"],
+  "provenance": {
+    "author_id": "author.host",
+    "source": "msr.example",
+    "recorded_at_logical": 0
+  }
+}

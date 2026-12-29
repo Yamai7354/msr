@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "pack_id": "pack.resource",
+  "version": "1.0.0",
+  "supported_modes": ["disabled", "deterministic"],
+  "dependencies": [],
+  "component_schemas": [
+    {
+      "schema_id": "comp.location",
+      "schema_version": "1.0.0",
+      "fields": [
+        {"name": "place_id", "value_type": "entity_ref"}
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "definition_id": "resource.transfer",
+      "kind": "action",
+      "required_capabilities": ["resource.transfer"],
+      "supported_predicates": {"min_amount": "integer"},
+      "supported_parameters": {"unit": "string"},
+      "action_parameters": {"amount": "integer", "unit": "string"},
+      "allowed_writes": [
+        {"schema_id": "comp.location", "field": "place_id"}
+      ],
+      "handler_id": "handler.resource.transfer",
+      "handler_version": "1.0.0"
+    }
+  ]
+}
